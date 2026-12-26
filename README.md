@@ -1,6 +1,6 @@
 # Excel Salary Dashboard
-
-![Excel Salary Dashboard]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Final_Dashboard.gif")
+  
+![Excel Salary Dashboard](https://github.com/user-attachments/assets/e268ba92-9b7a-49cb-a6a1-b78658f0599a)  
 
 ## Project Overview
 
@@ -8,46 +8,49 @@ This Excel dashboard helps job seekers explore salaries for data-related roles a
 
 The project uses a 2023 data jobs dataset provided as part of an Excel course. The dataset includes job titles, salaries, locations, and skills.
 
-**Dashboard workbook:** [1_Salary_Dashboard.xlsx](Salary_Dashboard.xlsx)
+**Dashboard workbook:** [Salary_Dashboard.xlsx](Salary_Dashboard.xlsx)
 
 ## Excel Skills Demonstrated
 
-- **Charts:** Bar charts and map charts
-- **Formulas and functions:** `MEDIAN`, `IF`, `SEARCH`, `ISNUMBER`, and `FILTER`
-- **Data validation:** Dropdown lists for dashboard filters
+- 📉**Charts:** Bar charts and map charts
+- 🧮**Formulas and functions:** `MEDIAN`, `IF`, `SEARCH`, `ISNUMBER`, and `FILTER`
+- ❎**Data validation:** Dropdown lists for dashboard filters
 
 ## Dataset
 
 The dataset contains information about data-related jobs in 2023, including:
 
-- Job titles
-- Salaries
-- Locations
-- Skills
+- 👨‍💼Job titles
+- 💰Salaries
+- 📍Locations
+- 🛠️Skills
 
 ## Dashboard Features and Analysis
 
-### 1. Median Salary by Job Title
+### 📉 Charts
 
-![Median salary bar chart]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Chart1.png")
+### 1. 📊Median Salary by Job Title - Bar Chart
 
-- **Excel feature:** Bar chart with formatted salary values.
-- **Design:** Horizontal bars make it easier to compare median salaries across job titles.
-- **Data organization:** Job titles are sorted by descending median salary.
-- **Observation:** In this dataset, senior roles and engineering roles appear among the higher-paying positions compared with analyst roles.
+![Median salary bar chart](https://github.com/user-attachments/assets/16521e91-3b23-4044-8e5f-0cb2e3d020e9)
 
-### 2. Median Salary by Country
+- 🛠️**Excel feature:** Bar chart with formatted salary values.
+- 🎨**Design:** Horizontal bars make it easier to compare median salaries across job titles.
+- 📉**Data organization:** Job titles are sorted by descending median salary.
+- 💡**Observation:** In this dataset, senior roles and engineering roles appear among the higher-paying positions compared with analyst roles.
 
-![Country median salary map]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Country_Map.gif")
+### 2. 🗺️Median Salary by Country - Map Chart
 
-- **Excel feature:** Map chart.
-- **Design:** Color coding helps distinguish salary levels by country.
-- **Data represented:** Median salary for each country with available data.
-- **Purpose:** Makes geographic differences in salaries easier to explore.
+![Country median salary map](https://github.com/user-attachments/assets/b6b7ff2e-9c87-4b11-988a-80d5843a2cae)
 
-## Formulas and Functions
+- 🛠️**Excel feature:** Map chart.
+- 🎨**Design:** Color coding helps distinguish salary levels by country.
+- 📊**Data represented:** Median salary for each country with available data.
+- 👁️ **Visual Enhancement:** Makes geographic differences in salaries easier to explore.
+- 💡**Insights Gained:** Enables quick grasp of global salary disparities and highlights high/low salary regions.
 
-### Median Salary by Job Title
+## 🧮Formulas and Functions
+
+### 💰Median Salary by Job Title
 
 ```excel
 =MEDIAN(
@@ -70,15 +73,15 @@ This formula calculates the median annual salary using multiple criteria:
 
 The result is used to populate the dashboard's salary table.
 
-**Supporting table:**
+**👁️Supporting table:**
 
-![Median salary background table]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Background Table 1.png")
+![Median salary background table](https://github.com/user-attachments/assets/71424291-4685-458e-a013-29956b76aea1)
 
-**Dashboard implementation:**
+**📉Dashboard implementation:**
 
-![Median salary dashboard section]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Job_Title.png")
+![Median salary dashboard section](https://github.com/user-attachments/assets/6899d7b0-4506-41d5-a2a8-ce6ea3c27136)
 
-### Count of Job Schedule Types
+### ⏰Count of Job Schedule Types
 
 ```excel
 =FILTER(J2#,(NOT(ISNUMBER(SEARCH("and",J2#))+ISNUMBER(SEARCH(",",J2#))))*(J2#<>0))
@@ -86,15 +89,15 @@ The result is used to populate the dashboard's salary table.
 
 This formula uses `FILTER` to return entries from the spilled range `J2#` while excluding entries that contain `and` or a comma, as well as zero values. The resulting list is used to populate the job schedule type table.
 
-**Supporting table:**
+**👁️Supporting table:**
 
-![Job schedule type supporting table]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Background Table 2.png")
+![Job schedule type supporting table](https://github.com/user-attachments/assets/5baaad9c-c17d-4c9f-879b-8b1fc9dd2952)
 
-**Dashboard implementation:**
+**📉Dashboard implementation:**
 
-![Job schedule type dashboard section]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Type.png")
+![Job schedule type dashboard section](https://github.com/user-attachments/assets/ffc5d083-e4e8-45c3-a358-4d451a8aa40c)
 
-## Data Validation
+## ❎Data Validation
 
 Data validation dropdowns are used for the **Job Title**, **Country**, and **Type** dashboard selections.
 
@@ -103,7 +106,7 @@ This helps users:
 - Avoid inconsistent or invalid entries.
 - Interact with the dashboard more easily.
 
-![Dashboard data validation]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Data_Validation.gif")
+![Dashboard data validation](https://github.com/user-attachments/assets/723c7c5c-19c0-4ed2-8c1b-29955cc13e84)
 
 ## Conclusion
 
