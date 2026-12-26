@@ -1,6 +1,6 @@
 # Excel Salary Dashboard
 
-![Excel Salary Dashboard](0_Resources/Images/1_Salary_Dashboard_Final_Dashboard.gif)
+![Excel Salary Dashboard]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Final_Dashboard.gif")
 
 ## Project Overview
 
@@ -8,7 +8,7 @@ This Excel dashboard helps job seekers explore salaries for data-related roles a
 
 The project uses a 2023 data jobs dataset provided as part of an Excel course. The dataset includes job titles, salaries, locations, and skills.
 
-**Dashboard workbook:** [1_Salary_Dashboard.xlsx](1_Salary_Dashboard.xlsx)
+**Dashboard workbook:** [1_Salary_Dashboard.xlsx](Salary_Dashboard.xlsx)
 
 ## Excel Skills Demonstrated
 
@@ -29,7 +29,7 @@ The dataset contains information about data-related jobs in 2023, including:
 
 ### 1. Median Salary by Job Title
 
-![Median salary bar chart](0_Resources/Images/1_Salary_Dashboard_Chart1.png)
+![Median salary bar chart]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Chart1.png")
 
 - **Excel feature:** Bar chart with formatted salary values.
 - **Design:** Horizontal bars make it easier to compare median salaries across job titles.
@@ -38,7 +38,7 @@ The dataset contains information about data-related jobs in 2023, including:
 
 ### 2. Median Salary by Country
 
-![Country median salary map](0_Resources/Images/1_Salary_Dashboard_Country_Map.gif)
+![Country median salary map]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Country_Map.gif")
 
 - **Excel feature:** Map chart.
 - **Design:** Color coding helps distinguish salary levels by country.
@@ -72,11 +72,11 @@ The result is used to populate the dashboard's salary table.
 
 **Supporting table:**
 
-![Median salary background table](0_Resources/Images/1_Salary_Dashboard_Screenshot1.png)
+![Median salary background table]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Background Table 1.png")
 
 **Dashboard implementation:**
 
-![Median salary dashboard section](0_Resources/Images/1_Salary_Dashboard_Job_Title.png)
+![Median salary dashboard section]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Job_Title.png")
 
 ### Count of Job Schedule Types
 
@@ -88,11 +88,11 @@ This formula uses `FILTER` to return entries from the spilled range `J2#` while 
 
 **Supporting table:**
 
-![Job schedule type supporting table](0_Resources/Images/1_Salary_Dashboard_Screenshot2.png)
+![Job schedule type supporting table]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Background Table 2.png")
 
 **Dashboard implementation:**
 
-![Job schedule type dashboard section](0_Resources/Images/1_Salary_Dashboard_Type.png)
+![Job schedule type dashboard section]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Type.png")
 
 ## Data Validation
 
@@ -103,7 +103,7 @@ This helps users:
 - Avoid inconsistent or invalid entries.
 - Interact with the dashboard more easily.
 
-![Dashboard data validation](0_Resources/Images/1_Salary_Dashboard_Data_Validation.gif)
+![Dashboard data validation]("D:\Projects\Project_1-Salary Dashboard\Salary_Dashboard_Data_Validation.gif")
 
 ## Conclusion
 
