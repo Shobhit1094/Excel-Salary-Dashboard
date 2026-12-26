@@ -108,6 +108,10 @@ This helps users:
 
 ![Dashboard data validation](https://github.com/user-attachments/assets/723c7c5c-19c0-4ed2-8c1b-29955cc13e84)
 
+## Credits & Acknowledgement
+
+This project was developed as part of my self-learning journey in Data Analytics, following a YouTube tutorial. The dataset and project concept were used for learning and practice. I independently worked on understanding the Excel formulas, building the dashboard, and analyzing the data.
+
 ## Conclusion
 
 This project demonstrates how Excel charts, formulas, functions, and data validation can be combined to build an interactive salary dashboard. It provides a way to explore salary patterns across data-related job titles, countries, and job schedule types, and to see how these selections relate to median salaries.
