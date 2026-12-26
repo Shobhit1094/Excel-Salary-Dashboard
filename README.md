@@ -110,4 +110,4 @@ This helps users:
 
 ## Conclusion
 
-This project demonstrates how Excel charts, formulas, functions, and data validation can be combined to build an interactive salary dashboard. It provides a way to explore salary patterns across data-related job titles, countries, and job schedule types, and to see how these selections relate to median salaries.hi
+This project demonstrates how Excel charts, formulas, functions, and data validation can be combined to build an interactive salary dashboard. It provides a way to explore salary patterns across data-related job titles, countries, and job schedule types, and to see how these selections relate to median salaries.
